@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>BPD Sumberejo Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark">BPD</div>
+    <div><strong>BPD SUMBEREJO DIGITAL</strong><small>Badan Permusyawaratan Desa</small></div>
+  </div>
+  <button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+  <nav id="nav">
+    <a href="#beranda">Beranda</a><a href="#profil">Profil BPD</a><a href="#aspirasi">Aspirasi</a>
+    <a href="#kegiatan">Kegiatan</a><a href="#informasi">Informasi</a><button class="navlogin" id="loginOpen">Login Pengurus</button>
+  </nav>
+</header>
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-copy">
+    <span class="eyebrow">DESA SUMBEREJO · SUKODONO · LUMAJANG</span>
+    <h1>Suara Masyarakat,<br><em>Arah Pembangunan Desa.</em></h1>
+    <p>Website informasi dan pelayanan aspirasi Badan Permusyawaratan Desa Sumberejo.</p>
+    <a class="btn" href="#aspirasi">Sampaikan Aspirasi <span>→</span></a>
+  </div>
+  <div class="hero-card">
+    <div class="seal">BPD</div>
+    <p class="hero-card-title">BPD DESA SUMBEREJO</p>
+    <p>Kecamatan Sukodono<br>Kabupaten Lumajang, Jawa Timur</p>
+    <div class="term">MASA JABATAN <strong>2026—2034</strong></div>
+  </div>
+</section>
+<section class="intro">
+  <div><span class="eyebrow green">SELAMAT DATANG</span><h2>Terbuka, menampung, dan<br>mengawal aspirasi warga.</h2></div>
+  <p>BPD merupakan lembaga yang menjalankan fungsi permusyawaratan desa. Melalui website ini, masyarakat dapat menyampaikan masukan dan mengikuti informasi kegiatan BPD Desa Sumberejo.</p>
+</section>
+<section class="section" id="profil">
+  <div class="section-head"><div><span class="eyebrow green">STRUKTUR ORGANISASI</span><h2>Pengurus BPD</h2></div><span class="pill">Periode 2026–2034</span></div>
+  <div class="people">
+    <article class="person lead"><div class="avatar">M</div><span>Ketua</span><h3>Mustofa</h3></article>
+    <article class="person lead"><div class="avatar">BU</div><span>Wakil Ketua</span><h3>Bahrul Ulum</h3></article>
+    <article class="person"><div class="avatar">M</div><span>Sekretaris</span><h3>Muawanah</h3></article>
+    <article class="person"><div class="avatar">D</div><span>Seksi Pemerintahan</span><h3>Dini</h3></article>
+    <article class="person"><div class="avatar">FL</div><span>Seksi Pembangunan</span><h3>Faisol Lihin</h3></article>
+    <article class="person"><div class="avatar">S</div><span>Anggota</span><h3>Samsudin</h3></article>
+    <article class="person"><div class="avatar">A</div><span>Anggota</span><h3>Afi</h3></article>
+  </div>
+</section>
+<section class="asp-section" id="aspirasi">
+  <div class="asp-copy"><span class="eyebrow">LAYANAN MASYARAKAT</span><h2>Aspirasi Anda<br>penting bagi desa.</h2><p>Sampaikan saran, usulan, atau pengaduan kepada BPD Desa Sumberejo melalui formulir berikut.</p>
+    <div class="note">Catatan: jangan sertakan kata sandi, nomor identitas, atau informasi pribadi yang tidak diperlukan.</div>
+  </div>
+  <form id="aspirationForm" class="form-card">
+    <h3>Kirim Aspirasi</h3>
+    <label>Nama <input name="nama" required maxlength="80" placeholder="Nama Anda"></label>
+    <label>Dusun / RT-RW <input name="wilayah" maxlength="100" placeholder="Contoh: Dusun ... / RT 01 RW 02"></label>
+    <label>Jenis aspirasi
+      <select name="jenis" required><option value="">Pilih kategori</option><option>Saran</option><option>Usulan pembangunan</option><option>Pengaduan</option><option>Pertanyaan</option><option>Lainnya</option></select>
+    </label>
+    <label>Isi aspirasi <textarea name="isi" required minlength="10" maxlength="2000" rows="5" placeholder="Tuliskan aspirasi Anda dengan jelas..."></textarea></label>
+    <button class="btn full" type="submit">Kirim Aspirasi →</button>
+    <p class="form-status" id="formStatus" role="status">Versi contoh: data tersimpan hanya di perangkat/browser ini.</p>
+  </form>
+</section>
+<section class="section" id="kegiatan">
+  <div class="section-head"><div><span class="eyebrow green">DOKUMENTASI</span><h2>Kegiatan BPD</h2></div></div>
+  <div class="empty"><div class="empty-icon">▧</div><h3>Dokumentasi kegiatan</h3><p>Informasi foto dan laporan kegiatan BPD akan ditampilkan di bagian ini setelah diperbarui oleh pengurus.</p></div>
+</section>
+<section class="section info-section" id="informasi">
+  <div class="section-head"><div><span class="eyebrow green">PUSAT INFORMASI</span><h2>Informasi Desa & BPD</h2></div></div>
+  <div class="info-grid">
+    <article><div class="info-icon">▤</div><h3>Peraturan Desa</h3><p>Tempat publikasi peraturan desa dan dokumen terkait.</p><span class="coming">Belum ada dokumen</span></article>
+    <article><div class="info-icon">◷</div><h3>Jadwal Musyawarah</h3><p>Jadwal rapat dan musyawarah desa yang diumumkan BPD.</p><span class="coming">Belum ada jadwal</span></article>
+    <article><div class="info-icon">▣</div><h3>Laporan & Hasil</h3><p>Ringkasan kegiatan, hasil musyawarah, dan laporan BPD.</p><span class="coming">Belum ada laporan</span></article>
+  </div>
+</section>
+</main>
+<footer><div class="brand"><div class="mark">BPD</div><div><strong>BPD SUMBEREJO DIGITAL</strong><small>Desa Sumberejo, Kecamatan Sukodono</small></div></div><p>© 2026 BPD Desa Sumberejo. Website informasi masyarakat.</p><p class="disclaimer">Website awal / prototipe. Publikasi resmi menunggu verifikasi pengurus BPD.</p></footer>
+
+<div class="modal" id="loginModal" aria-hidden="true">
+  <div class="modal-box"><button class="close" id="loginClose" aria-label="Tutup">×</button><span class="eyebrow green">AREA PENGURUS</span><h2>Login Pengurus</h2><p>Fitur login belum dihubungkan ke sistem akun yang aman.</p><p class="warning">Jangan gunakan kata sandi asli pada versi contoh ini.</p><button class="btn full" id="loginOk">Mengerti</button></div>
+</div>
+<script src="script.js"></script>
+</body></html>
